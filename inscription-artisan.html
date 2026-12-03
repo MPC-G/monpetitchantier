@@ -142,6 +142,7 @@ function goToPayment(plan, uid, email) {
   url.searchParams.set('client_reference_id', uid);
   url.searchParams.set('prefilled_email', email);
   url.searchParams.set('locale', 'fr');
+  url.searchParams.set('prefilled_promo_code', 'LANCEMENT');
   location.href = url.toString();
 }
 
